@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#000000">
+    <title>Liquid Nebula Chess</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23000' width='100' height='100'/><text y='75' font-size='80' fill='%2300ffff'>♔</text></svg>">
+</head>
+<body>
+    <div id="info">
+        <h1>Liquid Nebula Chess</h1>
+        <p>Tap: Select & Move pieces</p>
+        <p id="turn">Turn: Solar Flare (Orange)</p>
+        <div class="controls desktop">
+            <p>🖱️ Right-click + Drag: Rotate view</p>
+            <p>🖱️ Scroll: Zoom in/out</p>
+        </div>
+        <div class="controls mobile">
+            <p>👆 Pinch: Zoom in/out</p>
+            <p>👆 Two-finger drag: Rotate view</p>
+        </div>
+    </div>
+    <div id="hint">Tap on an orange piece to start!</div>
+    <button id="resetBtn">🔄 Reset</button>
+    <div id="touchControls">
+        <button class="touch-btn" id="rotateLeftBtn">↶</button>
+        <button class="touch-btn" id="rotateRightBtn">↷</button>
+    </div>
+    <div id="message"></div>
+    <div id="container"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
